@@ -77,3 +77,7 @@ tests/         テスト (python -m unittest discover tests)
 ## 動作環境
 
 Python 3.9 以上 / anthropic SDK
+
+## ライセンス
+
+MIT License です。詳しくは [LICENSE](LICENSE) を参照してください。
